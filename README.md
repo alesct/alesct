@@ -8,8 +8,8 @@
 
 - 빅데이터 분석이랑 머신러닝 공부하고 있어요
 - AI 목소리 생성 프로젝트에 관심이 많아요 — 아직 많이 못 해봤지만 꼭 해보고 싶어요 (つ . •́ _ʖ •̀ .)つ
-- 사이버 보안도 공부할 예정이에요 — 요즘 너무 중요한 분야잖아요
-- 페루 출신이에요 ( ˘ω˘ )
+- 사이버 보안도 공부할 예정이에요 — 요즘 너무 중요한 분야잖아요 ( ˘ω˘ )
+- - 언어: 🇬🇧 영어 · 🇪🇸 스페인어 · 🇰🇷 한국어 · 🇨🇳 중국어 (기초) (´• ω •`)
 
 ---
 
@@ -38,4 +38,6 @@
 
 ---
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alesct&show_icons=true&theme=calm)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alesct&layout=compact&theme=calm)
 *아직 배우는 중이지만 열심히 하고 있어요 (っ˘ω˘ς)*
