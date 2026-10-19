@@ -27,14 +27,6 @@
 - 사이버 보안 / Cybersecurity
 - CRM 분석 / 마케팅 데이터
 
----
-
-### 프로젝트 (•̀ᴗ•́)و
-
-| 프로젝트 | 설명 |
-|---------|------|
-| [Final_CRM](https://github.com/alesct/Final_CRM) | AdventureWorks CRM 인텔리전스 시스템 — Random Forest · FastAPI · Streamlit |
-| [CatDetector](https://github.com/alesct/CatDetector) | 얼굴 인식 탐지기 실습 — OpenCV |
 
 ---
 
