@@ -36,10 +36,9 @@
 ### GitHub 통계 (っ˘ω˘ς)
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=alesct&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alesct&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alesct&theme=tokyonight" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alesct&theme=tokyonight" height="165" />
 </p>
-
 <p align="left">
   <img src="https://streak-stats.demolab.com/?user=alesct&theme=tokyonight&hide_border=true" />
 </p>
